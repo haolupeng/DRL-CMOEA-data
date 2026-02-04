@@ -1,0 +1,37 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{multirow,booktabs,color,soul,threeparttable}
+\definecolor{hl}{rgb}{0.75,0.75,0.75}
+\sethlcolor{hl}
+\begin{document}
+\begin{table*}[htbp]
+\renewcommand{\arraystretch}{1.2}
+\centering
+\caption{No Title}
+\begin{tabular}{ccccccccccccc}
+\toprule
+Problem&$M$&$D$&CCMO&BiCo&CMOCSO&CMOEMT&MTCMO&MSCEA&CP\_TSEA&CT\_TSEA&MCCMO&DRL-MPCMOEA\\
+\midrule
+\multirow{1}{*}{DOC1}&2&6&1.8844e-2 (6.41e-2) $-$&3.3111e-1 (5.01e-2) $-$&3.1140e-1 (5.83e-2) $-$&1.3445e-1 (1.43e-1) $-$&3.4202e-1 (5.65e-3) $-$&3.1971e-1 (4.73e-2) $-$&8.2469e-2 (1.19e-1) $-$&1.6939e-2 (7.58e-2) $-$&3.4323e-1 (8.83e-4) $-$&\hl{3.4605e-1 (4.62e-4)}\\
+\hline
+\multirow{1}{*}{DOC2}&2&16&NaN (NaN)&NaN (NaN)&1.4777e-1 (0.00e+0) $\approx$&1.8923e-1 (1.95e-2) $-$&NaN (NaN)&NaN (NaN)&4.0474e-1 (2.37e-1) $\approx$&NaN (NaN)&\hl{6.2058e-1 (7.47e-3) $+$}&4.0460e-1 (8.42e-2)\\
+\hline
+\multirow{1}{*}{DOC3}&2&10&0.0000e+0 (0.00e+0) $\approx$&0.0000e+0 (0.00e+0) $\approx$&1.4655e-2 (3.39e-2) $\approx$&0.0000e+0 (0.00e+0) $\approx$&0.0000e+0 (0.00e+0) $\approx$&0.0000e+0 (0.00e+0) $\approx$&0.0000e+0 (0.00e+0) $\approx$&0.0000e+0 (0.00e+0) $\approx$&\hl{3.2655e-2 (1.01e-1) $\approx$}&0.0000e+0 (0.00e+0)\\
+\hline
+\multirow{1}{*}{DOC4}&2&8&1.0849e-1 (1.30e-1) $-$&3.3981e-1 (1.48e-1) $-$&2.7877e-1 (8.75e-2) $-$&1.3731e-1 (1.35e-1) $-$&4.8801e-1 (5.75e-2) $-$&3.8787e-1 (1.61e-1) $-$&4.1053e-1 (1.44e-1) $-$&8.5257e-2 (1.75e-1) $-$&\hl{5.4535e-1 (2.31e-3) $+$}&5.2732e-1 (1.08e-2)\\
+\hline
+\multirow{1}{*}{DOC5}&2&8&NaN (NaN)&NaN (NaN)&0.0000e+0 (0.00e+0) $\approx$&1.1426e-1 (1.98e-1) $\approx$&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&\hl{4.3699e-1 (1.31e-1) $+$}&2.2011e-1 (2.42e-1)\\
+\hline
+\multirow{1}{*}{DOC6}&2&11&3.5156e-2 (9.24e-2) $-$&1.2340e-1 (1.89e-1) $-$&1.7487e-1 (1.52e-1) $-$&1.3328e-1 (1.48e-1) $-$&1.5772e-1 (1.92e-1) $-$&1.8453e-1 (1.89e-1) $-$&1.7289e-1 (1.97e-1) $-$&0.0000e+0 (0.00e+0) $-$&4.2814e-1 (2.20e-1) $\approx$&\hl{5.1537e-1 (5.74e-2)}\\
+\hline
+\multirow{1}{*}{DOC7}&2&11&1.8951e-5 (8.04e-5) $-$&0.0000e+0 (0.00e+0) $-$&1.0047e-1 (1.43e-1) $\approx$&6.1214e-2 (9.56e-2) $\approx$&1.3547e-1 (1.60e-1) $\approx$&1.2255e-2 (5.48e-2) $-$&0.0000e+0 (0.00e+0) $-$&0.0000e+0 (0.00e+0) $-$&\hl{5.4778e-1 (2.61e-3) $+$}&2.0214e-1 (2.28e-1)\\
+\hline
+\multirow{1}{*}{DOC8}&3&10&0.0000e+0 (0.00e+0) $-$&0.0000e+0 (0.00e+0) $-$&0.0000e+0 (0.00e+0) $-$&0.0000e+0 (0.00e+0) $-$&2.1983e-3 (9.83e-3) $-$&0.0000e+0 (0.00e+0) $-$&9.1737e-3 (3.31e-2) $\approx$&0.0000e+0 (0.00e+0) $-$&0.0000e+0 (0.00e+0) $-$&\hl{1.7091e-1 (2.99e-1)}\\
+\hline
+\multirow{1}{*}{DOC9}&3&11&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)&NaN (NaN)\\
+\hline
+\multicolumn{3}{c}{$+/-/\approx$}&0/5/1&0/5/1&0/4/4&0/5/3&0/4/2&0/5/1&0/4/3&0/5/1&4/2/2&\\
+\bottomrule
+\end{tabular}
+\label{No Label}
+\end{table*}
+\end{document}
